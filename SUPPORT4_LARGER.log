@@ -1,0 +1,15 @@
+A12 (9, 1, 1, 1) 4 {'shapes': 20, 'mixed': 57, 'maxD': 83}
+A12 (8, 2, 1, 1) 12 {'shapes': 900, 'mixed': 155, 'maxD': 83}
+A12 (7, 3, 1, 1) 12 {'shapes': 4320, 'mixed': 146, 'maxD': 83}
+A12 (7, 2, 2, 1) 12 {'shapes': 7620, 'mixed': 146, 'maxD': 83}
+A12 (5, 5, 1, 1) 6 {'shapes': 3240, 'mixed': 80, 'maxD': 81}
+A12 (6, 4, 1, 1) 12 {'shapes': 6265, 'mixed': 148, 'maxD': 83}
+A12 (6, 2, 2, 2) 4 {'shapes': 13670, 'mixed': 45, 'maxD': 83}
+A12 (3, 3, 3, 3) 1 {'shapes': 14200, 'mixed': 16, 'maxD': 73}
+A12 (6, 3, 2, 1) 24 {'shapes': 52810, 'mixed': 293, 'maxD': 83}
+A12 (5, 3, 3, 1) 12 {'shapes': 50200, 'mixed': 157, 'maxD': 81}
+A12 (4, 4, 2, 2) 6 {'shapes': 57150, 'mixed': 78, 'maxD': 79}
+A12 (5, 4, 2, 1) 24 {'shapes': 74675, 'mixed': 308, 'maxD': 81}
+A12 (4, 4, 3, 1) 12 {'shapes': 63170, 'mixed': 167, 'maxD': 79}
+A12 (5, 3, 2, 2) 12 {'shapes': 95980, 'mixed': 142, 'maxD': 81}
+A12 (4, 3, 3, 2) 12 {'shapes': 165355, 'mixed': 153, 'maxD': 79}
