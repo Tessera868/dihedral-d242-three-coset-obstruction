@@ -1,0 +1,7 @@
+NEAR {'linear': 770, 'partitions': 269335, 'ordinary': 8939, 'mixed': 2373}
+EXCEPTION (1, 5, 5) {'linear': 11, 'partitions': 2772, 'ordinary': 252, 'mixed': 1}
+EXCEPTION (2, 5, 4) {'linear': 11, 'partitions': 6930, 'ordinary': 630, 'mixed': 6}
+EXCEPTION (3, 4, 4) {'linear': 11, 'partitions': 11550, 'ordinary': 1050, 'mixed': 1}
+EXCEPTION (3, 5, 3) {'linear': 11, 'partitions': 9240, 'ordinary': 840, 'mixed': 10}
+EXCEPTIONS TOTAL {'linear': 44, 'partitions': 30492, 'ordinary': 2772, 'mixed': 18}
+PASS all independent linear-equation lift profiles and direct mixed/rotation checks

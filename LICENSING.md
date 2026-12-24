@@ -1,0 +1,1 @@
+Original source code is MIT (LICENSE); original proof, notes, and outputs CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Third-party works cited remain under their respective rights and are not distributed. Public pseudonym Tessera; ChatGPT Dot assisted research, implementation and independent audit. No human peer review is claimed.
